@@ -6,7 +6,7 @@ function Welcome() {
   const navigate = useNavigate();
   return (
     <div
-      className="w-full grid grid-cols-1 md:grid-cols-2 gap-5 bg-gray-50 rounded-lg p-5 m-12 mx-auto"
+      className="w-full grid grid-cols-1 md:grid-cols-2 gap-5 bg-gray-50 rounded-lg p-5 mt-12 mb-8 mx-auto"
     >
       <div className="rounded overflow-hidden shadow-none px-6">
         <div>

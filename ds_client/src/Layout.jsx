@@ -2,7 +2,7 @@ import { Outlet } from "react-router-dom";
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
 import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
-import Quotes from "./components/Quotes/Quotes.jsx";
+// import Quotes from "./components/Quotes/Quotes.jsx";
 
 function Layout() {
   return (
@@ -20,7 +20,7 @@ function Layout() {
       <main className="flex-grow w-full">
         <div
           className="
-        w-full
+            w-full
             max-w-screen-2xl
             mx-auto
             px-4
@@ -28,9 +28,9 @@ function Layout() {
             md:px-8
             lg:px-10
             xl:px-12
-            py-6
-            sm:py-8
-            lg:py-10
+            py-0
+            sm:py-6
+            lg:py-0
         "
         >
           <Outlet />

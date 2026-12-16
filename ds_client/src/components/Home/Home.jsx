@@ -27,8 +27,8 @@ export default function Home() {
     },
   ];
   return (
-    <div className="animate-swipeUp w-full m-auto pt-3 max-w-none">
-      <Welcome />
+    <div className="animate-swipeUp w-full m-auto max-w-none">
+      <Welcome  />
       <Bio slides={slides} />
       <StayInTouch />
     </div>

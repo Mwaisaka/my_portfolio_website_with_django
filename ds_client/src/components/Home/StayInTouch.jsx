@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 function Contact() {
   const [isSending, setIsSending] = useState(false);
@@ -37,7 +37,7 @@ function Contact() {
       })
       .then(() => {
         setMessage(
-          "Thanks for contacting us! We will be in touch with you soon."
+          "Thanks for contacting us! We will be in touch with you soon.",
         );
         setEmail("");
         setIsValidEmail(false); // Reset the email validity
@@ -76,22 +76,14 @@ function Contact() {
     }
   }, [message]);
   return (
-    <div
-      className="rounded overflow-hidden shadow-none px-6 py-1"
-      style={{
-        marginBottom: "20px",
-        marginTop: "20px",
-      }}
-    >
+    <div className="overflow-hidden shadow-none px-6 py-5 bg-gray-50 rounded-lg mb-8">
       <h2 className="text-4xl font-bold text-center text-gray-800 mb-8">
         Stay In Touch
         <h3 className="text-base md:text-xl font-normal text-gray-800 mt-4 mb-8">
-          I'm happy to connect, listen and help. Let's work together and build
-          something awesome. Let's turn your idea to an even greater product.
-          <hr
-            className="border-t-2 border-red-700 mb-2"
-            style={{ width: "15%", margin: "15px auto" }}
-          />
+          I&apos;m happy to connect, listen and help. Let&apos;s work together
+          and build something awesome. Let&apos;s turn your idea to an even
+          greater product.
+           <hr className="border-t-2 border-orange-500 w-20 sm:w-28 mx-auto mt-5" />
         </h3>
       </h2>
 

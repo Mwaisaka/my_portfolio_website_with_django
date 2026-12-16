@@ -1,4 +1,3 @@
-import React from "react";
 import TodoApp from "../Images/Todo-App.png";
 import Weather from "../Images/Weather.png";
 import ProjectsCard from "./ProjectsCard.jsx";
@@ -41,28 +40,24 @@ function Projects() {
 
   return (
     <div
-      className="rounded overflow-hidden shadow-none px-6 py-1"
-      style={{ marginBottom: "20px", marginTop: "20px" }}
+      className="animate-swipeUp w-full bg-gray-50 rounded-lg mb-8 pb-4 mt-8"     
     >
-      <h2 className="text-4xl font-bold text-center text-gray-800 mb-8">
+      <h2 className="text-4xl font-bold text-center text-gray-800 bg-gray-200 p-4 rounded-lg mb-2">
         My Recent Works
-        <h3 className="text-2xl font-normal text-gray-800 mt-4 mb-8">
+        <h3 className="text-2xl font-normal text-gray-800 mt-4 mb-4">
           Here are a few projects I have worked on recently.
-          <hr
-            className="border-t-2 border-red-700 mb-2"
-            style={{ width: "15%", margin: "15px auto" }}
-          />
+          <hr className="border-t-2 border-orange-500 w-20 sm:w-28 mx-auto mt-5" />
         </h3>
       </h2>
 
       <div
-        className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3 gap-5"
-        style={{
-          maxWidth: "1200px",
-          height: "auto",
-          marginBottom: "10px",
-          marginTop: "10px",
-        }}
+        className="grid grid-cols-1 sm:grid-cols-1 md:grid-cols-3 lg:grid-cols-3 xl:grid-cols-3 gap-8 mx-auto p-10"
+        // style={{
+        //   maxWidth: "1200px",
+        //   height: "auto",
+        //   marginBottom: "10px",
+        //   marginTop: "10px",
+        // }}
       >
         {projects.map((project, index) => (
           <ProjectsCard key={index} {...project} />

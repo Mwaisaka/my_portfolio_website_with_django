@@ -1,4 +1,3 @@
-import React from "react";
 import MyProfilePhoto from "../Images/MyProfilePhoto.png";
 import { useNavigate } from "react-router-dom";
 import TypeWriter from "./TypeWriter.jsx";
@@ -7,11 +6,7 @@ function Welcome() {
   const navigate = useNavigate();
   return (
     <div
-      className="grid grid-cols-1 md:grid-cols-2 gap-5"
-      style={{
-        maxWidth: "1250px",
-        margin: "40px auto", // Center the grid horizontally and add top margin
-      }}
+      className="w-full grid grid-cols-1 md:grid-cols-2 gap-5 bg-gray-50 rounded-lg p-5 m-12 mx-auto"
     >
       <div className="rounded overflow-hidden shadow-none px-6">
         <div>
@@ -69,8 +64,8 @@ function Welcome() {
             ideals guide my approach to problem solving and life in general.
           </p>
           <button
-            onClick={() => navigate("/about")}
-            className="inline-block bg-orange-500 hover:bg-orange-700 text-white font-bold py-2 px-4 rounded mt-4"
+            onClick={() => navigate("/about/")}
+            className="inline-block bg-orange-500 hover:bg-orange-700 text-white font-bold py-2 px-4 rounded-lg mt-4"
           >
             Learn More
           </button>
@@ -90,7 +85,7 @@ function Welcome() {
       </div>
       <div className="flex items-center justify-center">
         <img
-          className="w-full max-w-sm h-auto mx-auto mt-4 block transform transition duration-300 ease-in-out hover:scale-105"
+          className="w-full max-w-sm h-auto mx-auto mt-4 block transform transition duration-300 ease-in-out hover:scale-105 rounded-lg"
           src={MyProfilePhoto}
           alt="Profile Photo"
         />

@@ -15,7 +15,7 @@ function Feedback() {
       },[]);
 
   return (
-    <div>
+    <div className="bg-gray-50 rounded-lg mt-8 mb-8">
       {/* <Testimonials testimonials={testimonials} setTestimonials={setTestimonials}/> */}
       <Reviews reviews={testimonials}/>
     </div>

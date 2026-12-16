@@ -19,18 +19,15 @@ export default function Carousel({ slides }) {
   useEffect(() => {
     const slideInterval = setInterval(nextSlide, slideIntervalTime);
     return () => clearInterval(slideInterval);
-  }, [current]);
+  }, [current, nextSlide]);
 
   return (
-    <div className="w-full m-auto pt-1">
-      <div
-        className="rounded overflow-hidden shadow-none px-4 py-2 mx-2 sm:mx-4 lg:mx-6"
-        style={{ marginBottom: "20px", marginTop: "10px" }}
-      >
+    <div className="w-full m-auto bg-gray-50 rounded-lg p-5 mb-10">
+      <div className="rounded overflow-hidden shadow-none px-4 py-2 mx-2 sm:mx-4 lg:mx-6">
         <h2 className="text-2xl md:text-4xl font-bold text-center text-gray-800 mb-4 md:mb-8">
           My Sample Projects
           <h3 className="text-base md:text-xl font-normal text-gray-800 mb-4 md:mb-8 py-2">
-          Here are some of my selected works I have done lately.
+            Here are some of my selected works I have done lately.
             <hr
               className="border-t-2 border-red-700 mb-2"
               style={{ width: "25%", margin: "15px auto" }}
@@ -50,7 +47,7 @@ export default function Carousel({ slides }) {
               <div
                 key={i}
                 className="relative w-full flex-none"
-                style={{ flex: "0 0 100%", height: "500px", width: "100px"}}
+                style={{ flex: "0 0 100%", height: "500px", width: "100px" }}
               >
                 <img
                   src={s.image}

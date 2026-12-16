@@ -6,8 +6,6 @@ export default function Header() {
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isPortfolioOpen, setPortfolioOpen] = useState(false);
 
-  const toggleMobileMenu = () => setMobileMenuOpen(!isMobileMenuOpen);
-
   // Function to close the mobile menu when a link is clicked
   const closeMobileMenu = () => {
     setMobileMenuOpen(false);
@@ -21,7 +19,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm rounded-lg">
-      <nav className=" w-full px-4 sm:px-6 lg:px-8 py-2">
+      <nav className="w-full px-4 sm:px-6 lg:px-8 py-2">
         <div className="max-w-screen-xl mx-auto flex flex-wrap items-center justify-between ">
           {/* Logo */}
           <Link to="/" className="flex items-center" onClick={closeMobileMenu}>
@@ -36,7 +34,7 @@ export default function Header() {
           <div className="flex items-center gap-3 lg:order-3">
             {/* Hire me button */}
             <Link
-              to="/about"
+              to="/about/"
               onClick={closeMobileMenu} // Close menu on button click
               className="text-white bg-orange-500 hover:bg-orange-600
               font-medium rounded-lg text-sm px-3 sm:px-5 py-2
@@ -47,31 +45,50 @@ export default function Header() {
 
             {/* Mobile menu toggle */}
             <button
-              onClick={toggleMobileMenu}
               type="button"
-              className="inline-flex items-center p-2 ml-1 text-sm text-gray-500 rounded-lg lg:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
-              aria-controls="mobile-menu-2"
+              onClick={() => setMobileMenuOpen(!isMobileMenuOpen)}
+              className="inline-flex items-center justify-center
+              p-2 text-gray-600 rounded-lg lg:hidden
+              hover:bg-gray-100 focus:outline-none
+              focus:ring-2 focus:ring-orange-300"
+              aria-controls="main-navigation"
               aria-expanded={isMobileMenuOpen}
+              aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
             >
-              <span className="sr-only">Open main menu</span>
-              <svg
-                className="w-6 h-6"
-                aria-hidden="true"
-                fill="currentColor"
-                viewBox="0 0 20 20"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  fillRule="evenodd"
-                  d="M3 5h14a1 1 0 011 1v2a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zM3 10h14a1 1 0 011 1v2a1 1 0 01-1 1H3a1 1 0 01-1-1v-2a1 1 0 011-1z"
-                  clipRule="evenodd"
-                ></path>
-              </svg>
+              {isMobileMenuOpen ? (
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                </svg>
+              ) : (
+                <svg
+                  className="w-6 h-6"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="M4 6h16M4 12h16M4 18h16"
+                  />
+                </svg>
+              )}
             </button>
           </div>
           <div
             className={`${
-              isMobileMenuOpen ? "block" : "hidden"
+              isMobileMenuOpen ? "block rounded-lg hover:bg-gray-100/50" : "hidden"
             } justify-between items-center w-full lg:flex lg:w-auto lg:order-1`}
             id="mobile-menu-2"
           >

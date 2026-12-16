@@ -1,4 +1,3 @@
-import React from "react";
 import Welcome from "../Home/Welcome";
 import Bio from "../Home/Bio";
 import Profile1 from "../Images/Profile1.png";

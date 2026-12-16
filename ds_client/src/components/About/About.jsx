@@ -16,12 +16,12 @@ export default function About() {
     <div className="animate-swipeUp w-full m-auto pt-3 max-w-none">
       <div className="rounded overflow-hidden shadow-none px-6 py-0">
         <div className="bg-gray-100 py-2">
-          <h1 class="text-5xl font-bold text-center text-gray-800 mb-4">
+          <h1 className="text-5xl font-bold text-center text-gray-800 mb-4">
             About Me
-            <h3 class="text-2xl font-normal text-gray-800 mt-4 mb-2">
+            <h3 className="text-2xl font-normal text-gray-800 mt-4 mb-2">
               Turning ideas into real life products is my calling.
               <hr
-                class="border-t-2 border-red-700  mb-2"
+                className="border-t-2 border-red-700  mb-2"
                 style={{ width: "15%", margin: "15px auto" }}
               />
             </h3>
@@ -42,7 +42,7 @@ export default function About() {
               <div className="font-bold text-xl mb-1 ">
                 <h3>Developing With a Passion While Exploring The World.</h3>
                 <hr
-                  class="border-t-2 border-red-700  mb-1 py-1"
+                  className="border-t-2 border-red-700  mb-1 py-1"
                   style={{
                     width: "20%",
                     margin: "15px auto",

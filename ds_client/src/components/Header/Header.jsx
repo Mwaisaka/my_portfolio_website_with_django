@@ -1,38 +1,51 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import SoftDev from "../Images/SoftDev.jpg";
 
 export default function Header() {
-  const [isSupportDropdownOpen, setSupportDropdownOpen] = useState(false);
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isPortfolioOpen, setPortfolioOpen] = useState(false);
 
-  const toggleSupportDropdown = () =>
-    setSupportDropdownOpen(!isSupportDropdownOpen);
   const toggleMobileMenu = () => setMobileMenuOpen(!isMobileMenuOpen);
 
   // Function to close the mobile menu when a link is clicked
-  const closeMobileMenu = () => setMobileMenuOpen(false);
+  const closeMobileMenu = () => {
+    setMobileMenuOpen(false);
+    setPortfolioOpen(false);
+  };
+
+  const navLinkClass = ({ isActive }) =>
+    `block py-2 px-3 transition-colors duration-200
+    ${isActive ? "text-orange-500" : "text-gray-700 hover:text-orange-500"}
+    lg:px-0`;
 
   return (
-    <header className="shadow-none sticky z-50 top-0">
-      <nav className="bg-white border-gray-200 px-4 lg:px-6 py-2.5 w-full">
-        <div className="flex flex-wrap justify-between items-center mx-auto max-w-screen-xl">
+    <header className="sticky top-0 z-50 bg-white shadow-sm">
+      <nav className=" w-full px-4 sm:px-6 lg:px-8 py-2">
+        <div className="max-w-screen-xl mx-auto flex flex-wrap items-center justify-between ">
+          {/* Logo */}
           <Link to="/" className="flex items-center" onClick={closeMobileMenu}>
             <img
               src={SoftDev}
-              className="mr-6 h-24"
               alt="Logo"
-              style={{ width: "100px", height: "100px" }}
+              className="h-14 w-14 sm:h-16 sm:w-16 lg:h-20 lg:w-20 object-contain"
             />
           </Link>
-          <div className="flex items-center lg:order-3 lg:px-24 lg:space-x-10">
+
+          {/* Right section */}
+          <div className="flex items-center gap-3 lg:order-3">
+            {/* Hire me button */}
             <Link
               to="/about"
-              className="text-white bg-orange-500 hover:bg-orange-500 focus:ring-4 focus:ring-orange-300 font-medium rounded-lg text-sm px-4 lg:px-5 py-2 lg:py-2.5 mr-2 focus:outline-none"
               onClick={closeMobileMenu} // Close menu on button click
+              className="text-white bg-orange-500 hover:bg-orange-600
+              font-medium rounded-lg text-sm px-3 sm:px-5 py-2
+              transition-colors duration-200"
             >
               Hire Me
             </Link>
+
+            {/* Mobile menu toggle */}
             <button
               onClick={toggleMobileMenu}
               type="button"
@@ -66,11 +79,7 @@ export default function Header() {
               <li>
                 <NavLink
                   to="/"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-black-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
+                  className={navLinkClass}
                   onClick={closeMobileMenu} // Close menu on link click
                 >
                   Home
@@ -78,83 +87,75 @@ export default function Header() {
               </li>
               <li>
                 <NavLink
-                  to="/about"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-gray-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
+                  to="/about/"
+                  className={navLinkClass}
                   onClick={closeMobileMenu} // Close menu on link click
                 >
                   About
                 </NavLink>
               </li>
-              <li>
-                <div
-                  className="relative dropdown px-3"
-                  onMouseEnter={() => setSupportDropdownOpen(true)}
-                  onMouseLeave={() => setSupportDropdownOpen(false)}
+
+              {/* Portfolio Dropdown */}
+              <li className="relative">
+                <button
+                  type="button"
+                  onClick={() => setPortfolioOpen(!isPortfolioOpen)}
+                  className="flex items-center justify-between
+                  w-full py-2 px-3 text-gray-700
+                  hover:text-orange-500 lg:px-0"
+                  aria-expanded={isPortfolioOpen}
                 >
-                  <span className="block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0 cursor-pointer flex items-center justify-between">
-                    Portfolio
-                    <svg
-                      className="w-4 h-4 ml-1 transition-transform duration-200"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                      xmlns="http://www.w3.org/2000/svg"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M19 9l-7 7-7-7"
-                      ></path>
-                    </svg>
-                  </span>
-                  {isSupportDropdownOpen && (
-                    <ul className="absolute bg-white pt-2 border border-gray-200 dropdown z-10">
-                      <li>
-                        <NavLink
-                          to="/portfolio"
-                          className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
-                          onClick={closeMobileMenu} // Close menu on link click
-                        >
-                          Portfolio
-                        </NavLink>
-                        <NavLink
-                          to="/gallery"
-                          className="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100"
-                          onClick={closeMobileMenu} // Close menu on link click
-                        >
-                          Gallery
-                        </NavLink>
-                      </li>
-                    </ul>
-                  )}
-                </div>
+                  Portfolio
+                  <svg
+                    className={`w-4 h-4 ml-2 transition-transform
+                    ${isPortfolioOpen ? "rotate-180" : ""}`}
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth="2"
+                      d="M19 9l-7 7-7-7"
+                    ></path>
+                  </svg>
+                </button>
+                {isPortfolioOpen && (
+                  <ul
+                    className="lg:absolute lg:left-0 lg:top-full
+                    lg:mt-2 lg:w-44 bg-white
+                    lg:shadow-lg lg:rounded-lg
+                    border border-gray-100 z-50"
+                  >
+                    <li>
+                      <NavLink
+                        to="/portfolio/"
+                        onClick={closeMobileMenu} // Close menu on link click
+                        className="block px-4 py-2 text-sm
+                        text-gray-700 hover:bg-orange-50
+                        hover:text-orange-500"
+                      >
+                        Portfolio
+                      </NavLink>
+                      <NavLink
+                        to="/gallery/"
+                        onClick={closeMobileMenu} // Close menu on link click
+                        className="block px-4 py-2 text-sm
+                        text-gray-700 hover:bg-orange-50
+                        hover:text-orange-500"
+                      >
+                        Gallery
+                      </NavLink>
+                    </li>
+                  </ul>
+                )}
               </li>
-              {/* <li>
-                <NavLink
-                  to="/planner"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-gray-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
-                  onClick={closeMobileMenu} // Close menu on link click
-                >
-                  Planner
-                </NavLink>
-              </li> */}
+
               <li>
                 <NavLink
-                  to="/testimonials"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-gray-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
+                  to="/testimonials/"
+                  className={navLinkClass}
                   onClick={closeMobileMenu} // Close menu on link click
                 >
                   Testimonials
@@ -162,12 +163,8 @@ export default function Header() {
               </li>
               <li>
                 <NavLink
-                  to="/weather"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-gray-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
+                  to="/weather/"
+                  className={navLinkClass}
                   onClick={closeMobileMenu} // Close menu on link click
                 >
                   Weather
@@ -175,12 +172,8 @@ export default function Header() {
               </li>
               <li>
                 <NavLink
-                  to="/contact"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-gray-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
+                  to="/contact/"
+                  className={navLinkClass}
                   onClick={closeMobileMenu} // Close menu on link click
                 >
                   Contact
@@ -188,12 +181,8 @@ export default function Header() {
               </li>
               <li>
                 <NavLink
-                  to="/admin-login"
-                  className={({ isActive }) =>
-                    `block py-2 pr-4 pl-3 duration-200 border-b border-gray-100 
-                    ${isActive ? "text-orange-500" : "text-gray-700"} 
-                    lg:hover:bg-transparent lg:border-0 hover:text-orange-700 lg:p-0`
-                  }
+                  to="/admin-login/"
+                  className={navLinkClass}
                   onClick={closeMobileMenu} // Close menu on link click
                 >
                   Site Admin

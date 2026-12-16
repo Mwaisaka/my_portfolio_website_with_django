@@ -65,7 +65,7 @@ function Main() {
     createRoutesFromElements(
       <Route path="/" element={<Layout />}>
         <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/about/" element={<About />} />
         <Route path="inscription" element={<StudentRegistration />} />
         <Route path="news" element={<News />} />
         <Route path="StudentRegistration" element={<StudentRegistration />} />
@@ -89,10 +89,9 @@ function Main() {
         <Route path="/UsersList" element={<UsersList />} />
         <Route path="/SubscribersList" element={<SubscribersList />} />
         <Route
-          path="admin-login"
+          path="admin-login/"
           element={<AdminLogin onLogin={handleLogin} user={user} />}
         />
-
 
         <Route path="accounting-records" element={<AccountingRecords />} />
         <Route path="admin" element={<Admin />} />
@@ -101,11 +100,11 @@ function Main() {
         <Route path="reports" element={<Report />} />
         <Route path="contact" element={<ContactUs />} />
         <Route path="planner" element={<ToDoWrapper />} />
-        <Route path="portfolio" element={<Portfolio />} />
-        <Route path="gallery" element={<Gallery />} />
-        <Route path="testimonials" element={<Testimonials />} />
-        <Route path="clock" element={<Clock />}/>
-        <Route path="weather" element={<Weather />} />
+        <Route path="portfolio/" element={<Portfolio />} />
+        <Route path="gallery/" element={<Gallery />} />
+        <Route path="testimonials/" element={<Testimonials />} />
+        <Route path="clock/" element={<Clock />}/>
+        <Route path="weather/" element={<Weather />} />
         <Route path="edittestimonials" element={<EditTestimonials />} />
       </Route>
     )

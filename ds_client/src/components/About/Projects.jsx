@@ -123,9 +123,9 @@ function Projects() {
   );
 
   return (
-    <section className="animate-swipeUp w-full bg-gray-50 rounded-lg mb-8 py-6 sm:py-8 mt-8">
+    <section className="animate-swipeUp w-full bg-gray-50 rounded-lg mb-8 mt-8">
       {/* Section Header */}
-      <div className="bg-gray-200 rounded-xl px-4 sm:px-6 py-8 mb-10 text-center">
+      <div className="bg-gray-200 rounded-lg px-4 sm:px-6 py-8 mb-10 text-center">
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-800">
           My Projects
         </h1>
@@ -191,8 +191,8 @@ function Projects() {
 
         <p className="text-gray-600 text-sm sm:text-base max-w-xl mx-auto mb-6">
           I enjoy collaborating with individuals and businesses to transform
-          ideas into effective digital solutions. Let&apos;s discuss how I can help
-          bring your next project to life.
+          ideas into effective digital solutions. Let&apos;s discuss how I can
+          help bring your next project to life.
         </p>
 
         <a

@@ -115,7 +115,7 @@ export default function Skils() {
           {/* Contact / CV Button */}
           <div className="mt-8 flex flex-wrap gap-4">
             <a
-              href="/contact"
+              href="/contact/"
               className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md"
             >
               Hire Me

@@ -20,7 +20,7 @@ export default function Header() {
     lg:px-0`;
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm">
+    <header className="sticky top-0 z-50 bg-white shadow-sm rounded-lg">
       <nav className=" w-full px-4 sm:px-6 lg:px-8 py-2">
         <div className="max-w-screen-xl mx-auto flex flex-wrap items-center justify-between ">
           {/* Logo */}

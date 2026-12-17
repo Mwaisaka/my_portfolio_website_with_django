@@ -49,7 +49,7 @@ export default function Carousel({ slides = [] }) {
     <section className="w-full bg-gray-50 rounded-xl p-3 sm:p-5 lg:p-8 mb-10 mt-8">
       {/* Section Heading */}
       <div className="text-center mb-6 sm:mb-8">
-        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-800">
+        <h2 className="text-2xl sm:text-3xl md:text-3xl lg:text-3xl font-bold text-gray-800">
           My Sample Projects
         </h2>
 

@@ -197,7 +197,7 @@ function Projects() {
 
         <a
           href="/contact/"
-          className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white font-semibold px-7 py-3 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md"
+          className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white font-semibold px-7 py-3 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md mb-5"
         >
           Let&apos;s Work Together
         </a>

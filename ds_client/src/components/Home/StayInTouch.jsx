@@ -77,7 +77,7 @@ function Contact() {
   }, [message]);
   return (
     <div className="overflow-hidden shadow-none px-6 py-5 bg-gray-50 rounded-lg mb-8">
-      <h2 className="text-4xl font-bold text-center text-gray-800 mb-8">
+      <h2 className="text-2xl sm:text-3xl md:text-3xl lg:text-3xl font-bold text-center text-gray-800 mb-8">
         Stay In Touch
         <h3 className="text-base md:text-xl font-normal text-gray-800 mt-4 mb-8">
           I&apos;m happy to connect, listen and help. Let&apos;s work together

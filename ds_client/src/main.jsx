@@ -38,7 +38,7 @@ import AdminLogin from "./components/SiteAdmin/AdminLogin.jsx";
 // import UserRegistration from "./components/Login/UserRegistration.jsx";
 
 import Report from "./components/SiteAdmin/Dashboard/Report/Report.jsx";
-import ContactUs from "./components/ContactUs/ContactUs.jsx";
+import ContactMe from "./components/ContactUs/ContactMe.jsx";
 
 import ToDoWrapper from "./components/Planner/ToDoWrapper.jsx";
 import SubscribersList from "./components/SiteAdmin/Dashboard/SubscribersList.jsx";
@@ -96,7 +96,7 @@ function Main() {
         <Route path="departments" element={<Department />} />
         <Route path="studentinfo" element={<StudentInfo />} />
         <Route path="reports" element={<Report />} />
-        <Route path="contact" element={<ContactUs />} />
+        <Route path="contact" element={<ContactMe />} />
         <Route path="planner" element={<ToDoWrapper />} />
         <Route path="portfolio/" element={<Portfolio />} />
         <Route path="gallery/" element={<Gallery />} />

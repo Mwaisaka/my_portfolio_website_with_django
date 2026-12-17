@@ -178,7 +178,7 @@ export default function Header() {
                   Testimonials
                 </NavLink>
               </li>
-              <li>
+              {/* <li>
                 <NavLink
                   to="/weather/"
                   className={navLinkClass}
@@ -186,7 +186,7 @@ export default function Header() {
                 >
                   Weather
                 </NavLink>
-              </li>
+              </li> */}
               <li>
                 <NavLink
                   to="/contact/"

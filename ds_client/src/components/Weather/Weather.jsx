@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import axios from "axios";
 import weather_image1 from "./../Images/weather_image1.png";
 
@@ -57,7 +57,7 @@ const Weather = () => {
 
   return (
     <div
-      className="mt-12 mb-8 flex justify-center items-center bg-gray-100"
+      className="mt-8 mb-8 flex justify-center items-center bg-gray-100 rounded-lg"
       style={{
         backgroundImage: `url(${weather_image1})`,
         backgroundSize: "cover",

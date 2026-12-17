@@ -301,7 +301,9 @@ function Testimonials() {
               className="grid grid-cols-1
               md:grid-cols-2 lg:grid-cols- gap-8"
             >
+              
               {currentReviews.map((review, index) => (
+                
                 <article
                   key={review.id || index}
                   className="bg-white p-6 rounded-2xl
@@ -312,7 +314,7 @@ function Testimonials() {
                   <div
                     className="flex items-center
                     justify-between mb-5"
-                  >
+                  >                    
                     <div className="flex items-center gap-3">
                       <div
                         className="w-11 h-11 rounded-full

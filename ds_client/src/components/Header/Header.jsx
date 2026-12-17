@@ -4,12 +4,12 @@ import SoftDev from "../Images/SoftDev.jpg";
 
 export default function Header() {
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [isPortfolioOpen, setPortfolioOpen] = useState(false);
+  // const [isPortfolioOpen, setPortfolioOpen] = useState(false);
 
   // Function to close the mobile menu when a link is clicked
   const closeMobileMenu = () => {
     setMobileMenuOpen(false);
-    setPortfolioOpen(false);
+    // setPortfolioOpen(false);
   };
 
   const navLinkClass = ({ isActive }) =>
@@ -18,7 +18,7 @@ export default function Header() {
     lg:px-0`;
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-sm rounded-lg">
+    <header className="sticky top-0 z-50 w-full bg-white shadow-sm rounded-lg">
       <nav className="w-full px-4 sm:px-6 lg:px-8 py-2">
         <div className="max-w-screen-xl mx-auto flex flex-wrap items-center justify-between ">
           {/* Logo */}
@@ -113,7 +113,7 @@ export default function Header() {
               </li>
 
               {/* Portfolio Dropdown */}
-              <li className="relative">
+              {/* <li className="relative">
                 <button
                   type="button"
                   onClick={() => setPortfolioOpen(!isPortfolioOpen)}
@@ -167,7 +167,7 @@ export default function Header() {
                     </li>
                   </ul>
                 )}
-              </li>
+              </li> */}
 
               <li>
                 <NavLink

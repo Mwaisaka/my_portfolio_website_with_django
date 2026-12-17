@@ -84,7 +84,7 @@ export default function AdminLoginForm({ onLogin }) {
   return (
     <section
       className="animate-swipeUp w-full min-h-[75vh]
-      bg-gray-50 flex items-center justify-center
+      bg-gray-100 flex items-center justify-center
       px-4 py-12 sm:px-6 lg:px-8 mt-8 mb-8 rounded-lg"
     >
       <div className="w-full max-w-md">
@@ -307,12 +307,12 @@ export default function AdminLoginForm({ onLogin }) {
         </div>
 
         {/* Bottom Copyright */}
-        <p
+        {/* <p
           className="text-center text-xs
           text-slate-400 mt-6"
         >
           © {new Date().getFullYear()} All Rights Reserved.
-        </p>
+        </p> */}
       </div>
     </section>
   );

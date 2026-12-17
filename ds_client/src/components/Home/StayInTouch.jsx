@@ -250,8 +250,8 @@ function Contact() {
             Have a Project or Opportunity in Mind?
           </h3>
           <p className="text-gray-600 text-sm sm:text-base mb-5">
-            I&apos;d be happy to discuss your ideas, explore possible collaborations,
-            or learn more about an employment opportunity.
+            I&apos;d be happy to discuss your ideas, explore possible
+            collaborations, or learn more about an employment opportunity.
           </p>
           <Link
             to="/contact/"

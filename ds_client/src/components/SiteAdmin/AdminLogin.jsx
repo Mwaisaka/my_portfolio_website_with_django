@@ -13,6 +13,7 @@ import {
   faSignInAlt,
 } from "@fortawesome/free-solid-svg-icons";
 
+// eslint-disable-next-line react/prop-types
 export default function AdminLoginForm({ onLogin }) {
   const navigate = useNavigate();
 

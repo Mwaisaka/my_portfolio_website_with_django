@@ -10,7 +10,6 @@ export default function About() {
     <div className="animate-swipeUp w-full">
       <AboutMe />
       <Services />
-      {/* <Experience /> */}
       <Skills />
       <Projects />
       <Feedback />

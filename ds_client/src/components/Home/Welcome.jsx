@@ -67,7 +67,7 @@ function Welcome() {
 
           {/* Professional Introduction */}
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-800 leading-tight">
-            I'm <span className="text-orange-500">Frank Mwaisaka</span>
+            I&apos;m <span className="text-orange-500">Frank Mwaisaka</span>
           </h1>
 
           {/* Animated Professional Titles */}

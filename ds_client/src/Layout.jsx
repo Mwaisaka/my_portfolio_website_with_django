@@ -6,7 +6,7 @@ import ScrollToTop from "./components/ScrollToTop/ScrollToTop.jsx";
 
 function Layout() {
   return (
-    <div className="flex flex-col min-h-screen w-full overflow-x-clip">
+    <div className="flex flex-col min-h-screen w-full overflow-x-clip bg-gray-100">
       {/* Scroll Management */}
       <ScrollToTop />
 

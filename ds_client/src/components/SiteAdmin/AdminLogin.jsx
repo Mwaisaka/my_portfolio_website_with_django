@@ -85,7 +85,7 @@ export default function AdminLoginForm({ onLogin }) {
     <section
       className="animate-swipeUp w-full min-h-[75vh]
       bg-gray-100 flex items-center justify-center
-      px-4 py-12 sm:px-6 lg:px-8 mt-8 mb-8 rounded-lg"
+      px-4 py-12 sm:px-6 lg:px-8 -mt-3 -mb-3 rounded-lg"
     >
       <div className="w-full max-w-md">
         {/* Login Card */}

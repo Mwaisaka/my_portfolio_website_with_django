@@ -1,7 +1,7 @@
 [
     {
         "id": 1,
-        "image": "../../public/Images/Todo-App.png",
+        "image": "/Images/Todo-App.png",
         "title": "Smart To-Do Application",
         "category": "Productivity & Task Management",
         "status": "Completed",
@@ -22,7 +22,7 @@
     },
     {
         "id": 2,
-        "image": "../../public/Images/Weather.png",
+        "image": "/Images/Weather.png",
         "title": "Weather Forecast Application",
         "category": "Weather & Information",
         "status": "Completed",

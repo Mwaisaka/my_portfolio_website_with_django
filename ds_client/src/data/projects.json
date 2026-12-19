@@ -16,7 +16,7 @@
             "Task Deletion",
             "Task Organization"
         ],
-        "technologies": [],
+        "technologies": ["React","Javascript","Tailwind CSS","Django","Python","REST API"],
         "liveLink": "https://todo-app-j0vq.onrender.com/",
         "githubLink": ""
     },
@@ -37,7 +37,7 @@
             "Wind Direction",
             "Rainfall & Precipitation"
         ],
-        "technologies": [],
+        "technologies": ["React","Javascript","Tailwind CSS","Django","Python","REST API"],
         "liveLink": "",
         "githubLink": ""
     },
@@ -58,7 +58,7 @@
             "Meal Planning",
             "Culinary Inspiration"
         ],
-        "technologies": [],
+        "technologies": ["React","Javascript","Tailwind CSS","Django","Python","REST API"],
         "liveLink": "",
         "githubLink": ""
     },
@@ -79,7 +79,7 @@
             "Travel & Exploration",
             "Knowledge Sharing"
         ],
-        "technologies": [],
+        "technologies": ["React","Javascript","Tailwind CSS","Django","Python","REST API"],
         "liveLink": "",
         "githubLink": ""
     }

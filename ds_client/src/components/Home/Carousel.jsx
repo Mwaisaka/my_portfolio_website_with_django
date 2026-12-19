@@ -1,10 +1,14 @@
 import { useState, useEffect, useCallback } from "react";
+import projects from "../../data/projects.json";
+
 import {
   BsFillArrowRightCircleFill,
   BsFillArrowLeftCircleFill,
 } from "react-icons/bs";
 
-export default function Carousel({ slides = [] }) {
+export default function Carousel() {
+  const slides = projects;
+
   const [current, setCurrent] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
 
@@ -86,18 +90,31 @@ export default function Carousel({ slides = [] }) {
               aria-hidden={index !== current}
             >
               {/* Project Image */}
-              <img
-                src={slide.image}
-                alt={slide.alt || slide.content || `Project ${index + 1}`}
-                className="w-full h-full object-cover object-center"
-                loading={index === 0 ? "eager" : "lazy"}
-              />
+              {slide.image ? (
+                <img
+                  src={slide.image}
+                  alt={`${slide.title} project screenshot`}
+                  className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+              ) : (
+                <div className="w-full h-full flex flex-col items-center justify-center bg-orange-50 text-orange-500">
+                  <span className="text-4xl mb-2">&lt;/&gt;</span>
+
+                  <span className="font-semibold text-sm sm:text-2xl md:text-3xl lg:text-3xl">
+                    Project Preview Coming Soon
+                  </span>
+                </div>
+              )}
 
               {/* Image Overlay */}
               <div className="absolute inset-0 bg-black/40 flex items-center justify-center p-4 sm:p-8">
                 <div className="max-w-3xl text-center">
-                  <h4 className="text-white text-lg sm:text-2xl md:text-3xl lg:text-4xl font-bold leading-relaxed drop-shadow-lg">
-                    {slide.content}
+                  <h3 className="text-white text-xl sm:text-2xl md:text-3xl lg:text-3xl font-bold">
+                    {slide.title}
+                  </h3>
+                  <h4 className="text-white text-md sm:text-2xl md:text-2xl lg:text-2xl  leading-relaxed drop-shadow-lg">
+                    ~{slide.description}
                   </h4>
                 </div>
               </div>

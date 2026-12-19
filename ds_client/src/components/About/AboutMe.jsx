@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import MyPhoto from "../Images/AboutMe.png";
+import MyPhoto from "../../../public/Images/AboutMe.png";
 
 export default function AboutMe() {
   const navigate = useNavigate();

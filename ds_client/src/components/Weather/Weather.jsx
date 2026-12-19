@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
-import weather_image1 from "./../Images/weather_image1.png";
+import weather_image1 from "../../../public/Images/weather_image1.png";
 
 const Weather = () => {
   const [weatherData, setWeatherData] = useState([]);

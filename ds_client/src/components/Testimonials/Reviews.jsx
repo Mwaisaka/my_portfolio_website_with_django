@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import Reviewer from "../Images/Reviewer.png";
+import Reviewer from "../../../public/Images/Reviewer.png";
 import Testimonials from "./Testimonials";
 
 function Reviews({ reviews = [], isLoading = false, error = "" }) {

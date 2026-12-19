@@ -1,6 +1,6 @@
-import Web from "../Images/Web.png";
-import WebScraping from "../Images/WebScraping.png";
-import EthicalHacking from "../Images/EthicalHacking.png";
+import Web from "../../../public/Images/Web.png";
+import WebScraping from "../../../public/Images/WebScraping.png";
+import EthicalHacking from "../../../public/Images/EthicalHacking.png";
 import { BsArrowRightCircleFill } from "react-icons/bs";
 
 function Services() {

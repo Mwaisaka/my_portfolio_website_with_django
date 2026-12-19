@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Clock from "../Clock/Clock";
 
-import SoftDev from "../Images/SoftDev.jpg";
+import SoftDev from "../../../public/Images/SoftDev.jpg";
 
 export default function Footer() {
   return (

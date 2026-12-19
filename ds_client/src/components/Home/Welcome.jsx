@@ -1,4 +1,4 @@
-import MyProfilePhoto from "../Images/MyProfilePhoto.png";
+import MyProfilePhoto from "../../../public/Images/MyProfilePhoto.png";
 import { useNavigate } from "react-router-dom";
 import TypeWriter from "./TypeWriter.jsx";
 

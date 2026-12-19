@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import SoftDev from "../Images/SoftDev.jpg";
+import SoftDev from "../../../public/Images/SoftDev.jpg";
 
 export default function Header() {
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);

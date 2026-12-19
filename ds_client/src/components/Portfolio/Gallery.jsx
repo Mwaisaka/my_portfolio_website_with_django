@@ -1,14 +1,14 @@
 import React from "react";
 
-import gallery1 from "../Images/gallery1.png";
-import gallery2 from "../Images/gallery2.png";
-import gallery3 from "../Images/gallery3.png";
-import gallery4 from "../Images/gallery4.png";
-import gallery5 from "../Images/gallery5.png";
-import gallery6 from "../Images/gallery6.png";
-import gallery7 from "../Images/gallery7.png";
-import gallery8 from "../Images/gallery8.png";
-import gallery9 from "../Images/gallery9.png";
+import gallery1 from "../../../public/Images/gallery1.png";
+import gallery2 from "../../../public/Images/gallery2.png";
+import gallery3 from "../../../public/Images/gallery3.png";
+import gallery4 from "../../../public/Images/gallery4.png";
+import gallery5 from "../../../public/Images/gallery5.png";
+import gallery6 from "../../../public/Images/gallery6.png";
+import gallery7 from "../../../public/Images/gallery7.png";
+import gallery8 from "../../../public/Images/gallery8.png";
+import gallery9 from "../../../public/Images/gallery9.png";
 
 function Gallery() {
   return (

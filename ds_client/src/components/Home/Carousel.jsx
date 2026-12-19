@@ -90,7 +90,7 @@ export default function Carousel() {
               aria-hidden={index !== current}
             >
               {/* Project Image */}
-              {/* {slide.image ? (
+              {slide.image ? (
                 <img
                   src={slide.image}
                   alt={`${slide.title} project screenshot`}
@@ -105,7 +105,7 @@ export default function Carousel() {
                     Project Preview Coming Soon
                   </span>
                 </div>
-              )} */}
+              )}
 
               {/* Image Overlay */}
               <div className="absolute inset-0 bg-black/40 flex items-center justify-center p-4 sm:p-8">

@@ -94,7 +94,7 @@ export default function Carousel() {
                 <img
                   src={slide.image}
                   alt={`${slide.title} project screenshot`}
-                  className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover"
                   loading="lazy"
                 />
               ) : (
